@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ztelliot&show_icons=true&theme=cobalt)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ztelliot&show_icons=true&theme=dark_github#gh-dark-mode-only)
 
 ![](https://github.com/ztelliot/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
 ![](https://github.com/ztelliot/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
